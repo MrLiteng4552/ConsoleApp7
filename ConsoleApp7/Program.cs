@@ -2,11 +2,75 @@
 {
     static void Main()
     {
-        int a = 5;
-        int b = 10;
-
+        int x = 7;
+        x = x - -1;
+        Console.Write($"{x} ");
     }
 }
+/*int x = 7;
+x = x - -1;
+Console.Write($"{x} ");*/
+
+/*
+
+Console.Write("Введите ваш возраст в городах: ");
+string input = Console.ReadLine();
+
+int years = int.Parse(input);
+
+int days = years * 365;
+
+int hours = days * 24;
+
+int m = hours * 60;
+
+Console.WriteLine($"Ваш возраст в дняхнометрожах: {days}, Ваш возравст в часах: {hours}, Ваш возравст в минутах: {m},");*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+Console.Write("Вада температура в Цельсия: ");
+string input = Console.ReadLine();
+
+double c = double.Parse(input);
+
+double f = c * 9.0 / 5.0 + 32;
+
+Console.WriteLine($"Температура в Фарен  гей   тах: {f}");*/
+
+
+
+
+
+
+
+
+
+/*int a = 5;
+int b = 10;
+
+a = a + b;
+b = a - b;
+a = a - b;*/
+
+
+
+
+
+
+
+
+
 /*Console.Write("Введите длину прямоугольника: ");
 double length = double.Parse(Console.ReadLine());
 
